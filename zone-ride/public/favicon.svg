@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <polygon points="50,5 93,25 93,75 50,95 7,75 7,25" fill="#FF6B6B" stroke="#FF8E8E" stroke-width="3"/>
+  <text x="50" y="60" text-anchor="middle" fill="white" font-size="32" font-weight="bold" font-family="Inter, sans-serif">ZR</text>
+</svg>
